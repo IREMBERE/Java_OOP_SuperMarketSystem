@@ -1,6 +1,3 @@
----
-
-```md
 # 🛒 Advanced Supermarket Management System (Java OOP + Docker)
 
 ## 📌 Overview
