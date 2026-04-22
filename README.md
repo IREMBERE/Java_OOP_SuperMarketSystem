@@ -214,7 +214,3 @@ This project includes:
 
 This system demonstrates a complete application of advanced OOP principles in Java combined with modern development practices like Docker and GitHub version control. It simulates real-world business logic in a structured and scalable way.
 
-```
-
----
-```
